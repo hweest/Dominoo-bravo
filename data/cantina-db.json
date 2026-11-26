@@ -1,0 +1,279 @@
+{
+  "profiles": {
+    "p_c308183ee634113b": {
+      "playerId": "p_c308183ee634113b",
+      "name": "El Asere",
+      "bankroll": 500,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 0,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "El Asere",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": true,
+        "vipGlasses": false,
+        "goldChain": true,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_33ad35ae275cdaf6": {
+      "playerId": "p_33ad35ae275cdaf6",
+      "name": "El Asere",
+      "bankroll": 500,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 0,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "El Asere",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": true,
+        "vipGlasses": false,
+        "goldChain": true,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_87141066d915e9f5": {
+      "playerId": "p_87141066d915e9f5",
+      "name": "El Asere",
+      "bankroll": 0,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 0,
+      "ownedItems": [
+        "hat_fedora_gold",
+        "shirt_silk_gold"
+      ],
+      "equippedProps": [],
+      "character": {
+        "name": "El Asere",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "fedora_gold",
+        "shirtStyle": "silk_gold",
+        "facialHair": "mustache",
+        "glasses": true,
+        "vipGlasses": false,
+        "goldChain": true,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_0e11d13120870757": {
+      "playerId": "p_0e11d13120870757",
+      "name": "El Asere",
+      "bankroll": 340,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 0,
+      "ownedItems": [
+        "acc_vip_glasses"
+      ],
+      "equippedProps": [],
+      "character": {
+        "name": "El Asere",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": true,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_bb0d0669f853e91a": {
+      "playerId": "p_bb0d0669f853e91a",
+      "name": "El Asere",
+      "bankroll": 245,
+      "points": 6,
+      "wins": 0,
+      "gamesPlayed": 0,
+      "ownedItems": [
+        "shirt_suit_don"
+      ],
+      "equippedProps": [
+        "shirt_suit_don"
+      ],
+      "character": {
+        "name": "El Asere",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "suit_don",
+        "facialHair": "mustache",
+        "glasses": true,
+        "vipGlasses": false,
+        "goldChain": true,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_a13c1114796768cd": {
+      "playerId": "p_a13c1114796768cd",
+      "name": "P1",
+      "bankroll": 440,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "P1",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_eedc4bc9a65d16c9": {
+      "playerId": "p_eedc4bc9a65d16c9",
+      "name": "P2",
+      "bankroll": 560,
+      "points": 152,
+      "wins": 1,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "P2",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_ae193baee092b339": {
+      "playerId": "p_ae193baee092b339",
+      "name": "P3",
+      "bankroll": 440,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "P3",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_a2c278c3207d43b7": {
+      "playerId": "p_a2c278c3207d43b7",
+      "name": "P4",
+      "bankroll": 560,
+      "points": 152,
+      "wins": 1,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "P4",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_bdfa6a478303d14a": {
+      "playerId": "p_bdfa6a478303d14a",
+      "name": "U0",
+      "bankroll": 440,
+      "points": 0,
+      "wins": 0,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "U0",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    },
+    "p_3aae6a1c435ca8bb": {
+      "playerId": "p_3aae6a1c435ca8bb",
+      "name": "U1",
+      "bankroll": 560,
+      "points": 100,
+      "wins": 1,
+      "gamesPlayed": 1,
+      "ownedItems": [],
+      "equippedProps": [],
+      "character": {
+        "name": "U1",
+        "skinColor": "#c68652",
+        "pantsColor": "#1e293b",
+        "hatStyle": "panama",
+        "shirtStyle": "guayabera_white",
+        "facialHair": "mustache",
+        "glasses": false,
+        "vipGlasses": false,
+        "goldChain": false,
+        "goldWatch": false,
+        "cigar": false
+      }
+    }
+  },
+  "tokens": {
+    "c236fe6493725b7c7112c118219f95465c7269d93c90f058": "p_c308183ee634113b",
+    "af0a60bfb71bee09fb879094ee00ff932f50481ef915d1c3": "p_33ad35ae275cdaf6",
+    "4cff055b86fcc2ce629f153983cedb3c29e0bcdc4d772779": "p_87141066d915e9f5",
+    "3e8ef60c971e4b0f611cbc4898cc42438ca24c9c1a2a993f": "p_0e11d13120870757",
+    "2acfe89c3c85beade41938cb0eca0d5b38845bda67657e84": "p_bb0d0669f853e91a",
+    "cd872ad28745d54912fbce00aa9a6c0b578933ecd23eb0fc": "p_a13c1114796768cd",
+    "b06f4e80c9eb39327f841fac06016ea7d0334af939b2342f": "p_eedc4bc9a65d16c9",
+    "b3394d00b54fdeadfe2dad83e371d818daaa04b266173e66": "p_ae193baee092b339",
+    "e2e1856bc7ba6ec4783d933f8bd44c2b9f1a2a8688580e99": "p_a2c278c3207d43b7",
+    "291c80ebf276ed3ce15218607177b6b25678d86044d8ddfd": "p_bdfa6a478303d14a",
+    "1744c86f8019153054bb1c234de60ac94982314c2fd74ab7": "p_3aae6a1c435ca8bb"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dominó Bravo 3D",
+  "description": "Juego 3D de dominó por apuestas en cantina donde cada cerveza sube tu aura y te hace más fuerte y letal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
